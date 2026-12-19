@@ -1,0 +1,30 @@
+# Frontend & Dashboard
+streamlit>=1.38.0,<2.0.0
+
+# Data Analysis & Machine Learning
+pandas>=2.2.0,<3.0.0
+numpy>=1.26.0,<3.0.0
+scikit-learn>=1.4.0,<2.0.0
+
+# Interactive Visualization
+plotly>=5.22.0,<7.0.0
+
+# PDF Extraction
+PyMuPDF>=1.24.0,<3.0.0
+pdfplumber>=0.11.0,<1.0.0
+
+# Google Gemini AI (official Google GenAI SDK)
+google-genai>=1.0.0,<4.0.0
+
+# Environment & Configuration
+python-dotenv>=1.0.0,<2.0.0
+
+# PDF Report Generation
+reportlab>=4.1.0,<5.0.0
+
+# Testing
+pytest>=8.0.0,<9.0.0
+
+# Directly imported supporting libraries used by src/
+pydantic>=2.7.0,<3.0.0      # Structured Gemini response schemas (src/gemini_service.py)
+matplotlib>=3.8.0,<4.0.0    # Static PNG charts embedded in PDF reports (src/visualization.py)

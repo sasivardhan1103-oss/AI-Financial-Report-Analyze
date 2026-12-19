@@ -1,0 +1,49 @@
+# Environment & Secrets
+.env
+.streamlit/secrets.toml
+*.key
+*.pem
+
+# Virtual Environments
+.venv/
+venv/
+env/
+python -m venv venv venv/
+
+# Python cache & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local Data & Confidential Uploads (do not commit raw datasets or private reports)
+data/financial_statements/*.pdf
+data/financial_statements/*.csv
+data/stock_data/*.csv
+data/financial_news/*.csv
+reports/*.pdf
+reports/*.csv
+!data/financial_statements/.gitkeep
+!data/stock_data/.gitkeep
+!data/financial_news/.gitkeep
+!reports/.gitkeep
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
